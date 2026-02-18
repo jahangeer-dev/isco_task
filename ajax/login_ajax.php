@@ -62,6 +62,6 @@ echo json_encode([
     "status" => "success",
     "redirect" => ($user['user_type'] === 'candidate')
         ? "candidate/personal_details.php"
-        : "employer/employer_profile.php"
+        : "employer/employer_details.php"
     ]);
 exit;

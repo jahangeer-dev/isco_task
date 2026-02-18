@@ -160,7 +160,13 @@ if(!$email_exists && !$phone_exists) // If new phone number and email addres are
            $status = true;
         }
         $conn->commit();
-        
+
+        // Set session so user is logged in immediately after registration
+        if (session_status() === PHP_SESSION_NONE) session_start();
+        $_SESSION['user_id']   = $new_user_id;
+        $_SESSION['user_type'] = $user_type;
+        $_SESSION['email']     = $email;
+
     } catch (Exception $e) {
         echo $e->getMessage();
         $conn->rollback();

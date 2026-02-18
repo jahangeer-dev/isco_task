@@ -28,7 +28,7 @@
         <!-- RIGHT MENU ITEMS -->
         <ul class="navbar-nav ms-auto">
           <li class="nav-item"><a class="nav-link" href="pages/login.php">Login</a></li>
-          <li class="nav-item"><a class="nav-link" href="pages/register.phpl">Register</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/register.php">Register</a></li>
         </ul>
 
       </div>

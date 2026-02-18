@@ -1,7 +1,7 @@
 <?php
 $host = "localhost";
-$user = "root";
-$pass = "";
+$user = "jobbaskets";
+$pass = "jobbaskets123";
 $dbname = "jobbaskets";
 
 $conn = new mysqli($host, $user, $pass, $dbname);

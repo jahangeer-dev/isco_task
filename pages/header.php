@@ -99,10 +99,10 @@ if (session_status() === PHP_SESSION_NONE) {
 			<div class="res-logo"><a href="index.html" title=""><img src="http://placehold.it/178x40" alt="" /></a></div>
 			<div class="menu-resaction">
 				<div class="res-openmenu">
-					<img src="images/icon.png" alt="" /> Menu
+					<i class="la la-bars"></i> Menu
 				</div>
 				<div class="res-closemenu">
-					<img src="images/icon2.png" alt="" /> Close
+					<i class="la la-close"></i> Close
 				</div>
 			</div>
 		</div>

@@ -107,6 +107,13 @@
 <script src="<?php echo BASE_URL; ?>js/parallax.js" type="text/javascript"></script>
 <script src="<?php echo BASE_URL; ?>js/select-chosen.js" type="text/javascript"></script>
 <script src="<?php echo BASE_URL; ?>js/jquery.scrollbar.min.js" type="text/javascript"></script>
+<script>
+  $(document).ready(function() {
+    if ($('.scrollbar-inner').length) {
+      $('.scrollbar-inner').scrollbar();
+    }
+  });
+</script>
 <script src="<?php echo BASE_URL; ?>js/circle-progress.min.js" type="text/javascript"></script>
 <script src="<?php echo BASE_URL; ?>js/tag.js" type="text/javascript"></script>
 <script src="<?php echo BASE_URL; ?>js/maps3.js" type="text/javascript"></script>
